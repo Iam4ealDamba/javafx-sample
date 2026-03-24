@@ -1,14 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
+<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="fr.iamdamba.javafxsample.pages.Index"
-            prefHeight="400.0" prefWidth="600.0">
-
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="fr.iamdamba.javafxsample.controllers.IndexController">
+    <children>
+        <Button fx:id="upBtn" layoutX="284.0" layoutY="33.0" mnemonicParsing="false" onAction="#onUpBtnEvent" text="Up" AnchorPane.topAnchor="30.0">
+            <padding>
+                <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+            </padding>
+        </Button>
+        <Button fx:id="downBtn" layoutX="277.0" layoutY="333.0" mnemonicParsing="false" onAction="#onDownBtnEvent" text="Down" AnchorPane.bottomAnchor="30.0">
+            <padding>
+                <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+            </padding>
+        </Button>
+        <Button fx:id="leftBtn" layoutX="28.0" layoutY="188.0" mnemonicParsing="false" onAction="#onLeftBtnEvent" text="Left" AnchorPane.leftAnchor="30.0">
+            <padding>
+                <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+            </padding>
+        </Button>
+        <Button fx:id="rightBtn" layoutX="532.0" layoutY="188.0" mnemonicParsing="false" onAction="#onRightBtnEvent" text="Right" AnchorPane.rightAnchor="30.0">
+            <padding>
+                <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+            </padding>
+        </Button>
+      <Circle fx:id="myCircle" fill="DODGERBLUE" layoutX="303.0" layoutY="200.0" radius="100.0" stroke="BLACK" strokeType="INSIDE" />
+    </children>
 </AnchorPane>
